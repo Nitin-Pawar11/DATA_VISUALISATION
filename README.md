@@ -1,10 +1,8 @@
-### ⚠️ One thing
 
-Only keep **Tailwind CSS** in the README if you're actually using it in the project. The repository has `tailwind.config.js`, so it's reasonable to mention the setup, but if you haven't actually used Tailwind classes yet, remove it from the Technologies section.
 
 --- 
 
-# 3. 📊 `DATA_VISUALISATION/README.md`
+#  📊 `DATA_VISUALISATION/README.md`
 
 Your repo currently has an `r project` folder. 5
 
